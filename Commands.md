@@ -15,4 +15,4 @@
        * [help](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Help)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Print help menu.
        * [exit](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Exit)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Exit program.
   * Side commands:
-       * abd&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; About description.
+       * [abd](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Abd)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; About description.
