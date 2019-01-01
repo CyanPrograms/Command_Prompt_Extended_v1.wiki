@@ -1,5 +1,3 @@
-# ----PING----
-
 ## Definition:
             
             Ping is a basic Internet program that allows a user to verify that a
