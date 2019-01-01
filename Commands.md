@@ -10,7 +10,7 @@
        * [vol](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Vol)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Displays the disk volume label and serial number, if they exist.
        * [sysinfo](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Sysinfo)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Displays all or specified system information.
        * [search](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Search)&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Searches thru previously called commands.
-       * cldir&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Clears the log direcotry.
+       * [cldir](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Cldir)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Clears the log direcotry.
        * about&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Display about information.
        * help&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Print help menu.
        * exit&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Exit program.
