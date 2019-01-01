@@ -10,7 +10,7 @@
             
             netstat
             
-## Options in ipicofig:
+## Options in netstat:
 
             -a            Displays all connections and listening ports.
             -b            Displays the executable involved in creating each connection or
