@@ -1,0 +1,18 @@
+> This site has a list of commands for the versions
+
+### v1.1.1 [ _Current_ ]:
+
+  * Main commands:
+       * [ping](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Ping)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Ping computer system.
+       * [nslookpu](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Nslookup)&nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Look up DNS information.
+       * [ipconfig](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Ipconfig)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Display network information.
+       * netstat&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Displays protocol statistics and current TCP/IP network connections.
+       * vol&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Displays the disk volume label and serial number, if they exist.
+       * sysinfo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Displays all or specified system information.
+       * search&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Searches thru previously called commands.
+       * cldir&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Clears the log direcotry.
+       * about&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Display about information.
+       * help&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Print help menu.
+       * exit&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Exit program.
+  * Side commands:
+       * abd&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; About description.
