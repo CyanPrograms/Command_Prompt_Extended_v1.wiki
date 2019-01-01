@@ -13,6 +13,6 @@
        * [cldir](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Cldir)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Clears the log direcotry.
        * [about](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/About)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Display about information.
        * [help](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Help)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Print help menu.
-       * exit&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Exit program.
+       * [exit](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Exit)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; Exit program.
   * Side commands:
        * abd&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; About description.
