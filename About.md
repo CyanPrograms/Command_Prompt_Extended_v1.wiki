@@ -1,7 +1,7 @@
 ## Definition:
             
             Shows details about the program: Author, version, creation date,
-            licence, version date.
+            license, version date.
 
 ## Command:
 
