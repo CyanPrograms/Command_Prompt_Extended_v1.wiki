@@ -1,0 +1,5 @@
+* [Home](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki)
+* [Releases](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Releases)
+* [Features](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Features)
+* [Commands](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Commands)
+* [Change Log](https://github.com/CyanPrograms/Command_Prompt_Extended_v1/wiki/Change-Log)
