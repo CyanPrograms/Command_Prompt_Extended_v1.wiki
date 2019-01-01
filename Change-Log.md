@@ -1,6 +1,14 @@
-## v1.1.1:
+## v1.1.2:
 
-Change Log:
+1.1.2019
+   -  Updated functions
+   -  Updated descriptions
+
+
+***
+
+  
+## v1.1.1:
     
 28.11.2018
 
